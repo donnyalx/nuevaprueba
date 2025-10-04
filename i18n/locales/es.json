@@ -1,0 +1,8 @@
+{
+  "welcome": "Bienvenido",
+  "greeting": "Hola, {name}!",
+  "counter": "Contador",
+  "creationTable": {
+    "button": "Enviar"
+  }
+}
